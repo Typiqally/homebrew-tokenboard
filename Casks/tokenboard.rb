@@ -1,6 +1,6 @@
 cask "tokenboard" do
-  version "0.10.0"
-  sha256 "c1ed2d56254fc9c0c709377d0a157edb33490a32d570fd4fd4895a7331692dd2"
+  version "0.11.0"
+  sha256 "ae4b10a023ba5b524bb2d2db3ee6146e4fcd772b3acce28ad5c2550c1091d657"
 
   url "https://github.com/Typiqally/tokenboard/releases/download/v#{version}/Tokenboard-#{version}.zip"
   name "Tokenboard"
